@@ -13,7 +13,7 @@ Every PWA needs :
 -- name
 -- icons
 -- start_url
--- display
+-- display(=standalone)
 -- prefer_related_applications=false
 - Service Workers : they are js programs which run in background, giving it offline functionality and updating the app as we go along. We use workbox npm package for this.
 ***
