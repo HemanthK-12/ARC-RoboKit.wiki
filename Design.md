@@ -1,4 +1,5 @@
-I thought these all pages were needed:
+The pitch :
+Robokit is an inventory management app of the robotics club of BITS Hyderabad. It has two kinds of users : Members and PORs. For a member, this helps us to view, borrow and request for more parts from the official inventory of ARC. When a request is made by a user, this goes to any POR who then approves/denies the request with a message and a deadline to return it. I thought these all pages were needed:
 - ## Home
   * Quick Search
   * Categories
