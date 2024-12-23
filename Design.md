@@ -15,4 +15,23 @@ I thought these all pages were needed:
   * Filter by : Category, Quantity, Status.
 
 - ## Profile
-  * 
+  * Google Photo
+  * Google Account Name
+  * Inventory Past History
+  * Frequently Bought Items
+  * Sign Out
+
+- ## Cart
+  * Item Cards Containing Name, Photo, Category
+  * Request Button at bottom
+  * Quantity on the side of each item
+
+- ## Item
+  * Item Photo (Should Contain Pin Diagram, Side View, Top View)
+  * Item Name
+  * Availability
+  * Category
+  * Description
+  * Datasheet attachment
+  * Quantity
+  * Request Button
