@@ -4,4 +4,4 @@ First, I'll try to make a pwa in svelte which consists of 2 pages :
 
 
 Creating a svelte app :  
-I use this ``` npm create svelte@latest test-name ``` for creating blank project as it is latest and officially supported.
+I use this ``` npx sv create pwa-oauth ``` for creating blank project as it is latest and officially supported.
