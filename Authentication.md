@@ -12,3 +12,7 @@ This gives a good idea of what we'll be doing with oauth2 where :
 - Client = Robokit
 - Resource Owner = User
 - User Agent = Browser
+
+
+
+[Click Here](https://console.cloud.google.com/welcome/new?pli=1) to configure the people who can access the app.
