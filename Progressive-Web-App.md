@@ -2,7 +2,7 @@ First I need to understand what is a PWA?
 
 PWA is a progressive web app, something which installs to your phone and interacts with the phone dimensions, but fetches things directly from the web, a kind of alternative for an app.
 
-Click [here](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps) and [here](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Guides/Making_PWAs_installable) for more details on PWAs, from MDN Docs.
+Click [here](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps), [here](https://web.dev/explore/progressive-web-apps) and [here](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Guides/Making_PWAs_installable) for more details on PWAs, from MDN Docs.
 
 
 Main advantages are Push notifications, responsiveness and offline capability.
