@@ -1,4 +1,4 @@
-Here's a detailed plan to proceed with your Firebase integration and implement the desired features:
+Rough plan to implement backend and database :
 
 ---
 
