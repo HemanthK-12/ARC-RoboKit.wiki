@@ -115,5 +115,3 @@ Rough plan to implement backend and database :
   - Use Firestore's real-time listeners to update search results and request statuses dynamically.
 - **Testing**:
   - Test login, search, and cart flows thoroughly with both member and non-member emails.
-
-Let me know if you need code examples or further clarification!
