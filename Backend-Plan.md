@@ -7,27 +7,32 @@ Rough plan to implement backend and database :
     - **Users**:
         - **Document ID**: User's unique Google ID or email hash.
         - **Fields**:
-            - `name`: Full name of the user.
-            - `email`: User's Google email.
-            - `photoUrl`: Profile photo URL.
-            - `isMember`: Boolean indicating club membership.
-            - `role`: Role of the user (e.g., member, POR).
+            - `name`: Full name of the student.
+            - `email`: User's BITSmail.
+            - `photoUrl`: Profile photo URL, scraped from BITSmail.
+            - `subsystem` : the subsystem to which they belong. (CNI/Mech/Electrical/Editorial)
+            - `project` : array of all projects they've worked on.
+            - `role`: Role of the user (e.g., member or POR).
     - **Inventory**:
         - **Document ID**: Unique ID for each inventory item.
         - **Fields**:
             - `name`: Item name.
             - `description`: Item description.
             - `quantity`: Total quantity available.
-            - `location`: Where the item is stored.
-            - `category`: Type of item (e.g., electronics, tools).
+            - `isLowStock`: boolean to see if low in stock or not.
+            - `category`: Type of item like motor, board, etc.
             - `imageUrl`: (Optional) URL to an image of the item.
     - **Requests**:
         - **Document ID**: Unique ID for each request.
         - **Fields**:
             - `userId`: ID of the user requesting the item.
             - `itemIds`: Array of item IDs requested.
+            - `quantity` : array of quantities of corresponding item id's.
+            - `deadline` : By when should the person return.
+            - `purpose` : string sent by user(mostly purpose) to POR, like additonal details, why you need, etc
+            - `receiveMessage` : message sent by POR to requestor.
             - `timestamp`: Date and time of the request.
-            - `status`: Status of the request (e.g., pending, approved, denied).
+            - `status`: Status of the request (e.g., pending, approved, rejected).
             - `approvers`: Array of emails of PORs who approved or rejected the request.
 
 ---
